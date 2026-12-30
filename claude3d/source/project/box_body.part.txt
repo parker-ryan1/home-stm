@@ -1,0 +1,43 @@
+partdown 3
+part "Electronics box" {
+  material "Aluminium casting alloy" (density: 2700 kg/m3)
+  color "#aab1b8"
+  bought
+  or made by machine, material "6061-T6"
+  designation "Die-cast aluminium box about 188 x 120 x 56"
+  // rough: a common die-cast size. Measure the box that you buy before drilling.
+  let wide = 188 mm
+  let deep = 120 mm
+  let tall = 52 mm
+  let wall = 2.5 mm
+  let row = 32 mm
+  sketch plan on xy { outline = rect(wide, deep, center: [wide / 2, deep / 2], corner: 6 mm) }
+  box = extrude(plan, tall)
+  sketch room_plan on box.top {
+    inner = rect(wide - 2 * wall, deep - 2 * wall, center: [wide / 2, deep / 2], corner: 3.5 mm)
+    post = rect(10 mm, 10 mm, center: [7 mm, 7 mm])
+    posts = repeat(post, at: [[0, 0], [wide - 14 mm, 0], [0, deep - 14 mm], [wide - 14 mm, deep - 14 mm]])
+    room = inner - posts
+  }
+  // Hollows the box, and leaves a post in each corner for the lid's screws.
+  room = cut(room_plan, depth: tall - wall)
+  lid_taps = hole(box.top, at: [[7 mm, 7 mm], [wide - 7 mm, 7 mm], [7 mm, deep - 7 mm], [wide - 7 mm, deep - 7 mm]], thread: "M3", depth: 12 mm)
+  // The circuit board's standoffs.
+  board_holes = hole(box.bottom, at: [[20 mm, -10 mm], [168 mm, -10 mm], [20 mm, -86 mm], [168 mm, -86 mm]], d: 3.4 mm, depth: 4 mm)
+  sketch usb_plan on box.front { opening = slot(from: [43.75 mm, 23.8 mm], to: [61.75 mm, 23.8 mm], width: 10 mm) }
+  // Room for a USB-C plug in either of the module's sockets.
+  usb_opening = cut(usb_plan, depth: 4 mm)
+  // The STOP button, where a hand finds it.
+  stop_hole = hole(box.front, at: [150 mm, 32 mm], d: 16.2 mm, depth: 4 mm)
+  // Back panel, from the left as seen from the front: tunnel signal, bias.
+  bnc_holes = hole(box.back, at: [[-25 mm, row], [-50 mm, row]], d: 12.9 mm, depth: 4 mm)
+  sketch dsub_plan on box.back { opening = rect(20.6 mm, 11.4 mm, center: [-88 mm, row], corner: 2 mm) }
+  // The nine-way socket for the scanner and slider drives.
+  dsub_opening = cut(dsub_plan, depth: 4 mm)
+  dsub_screws = hole(box.back, at: [[-75.5 mm, row], [-100.5 mm, row]], d: 3.2 mm, depth: 4 mm)
+  preamp_hole = hole(box.back, at: [-125 mm, row], d: 12.2 mm, depth: 4 mm)
+  // Low-voltage supply only.
+  supply_hole = hole(box.back, at: [-158 mm, row], d: 15.2 mm, depth: 4 mm)
+  supply_screws = hole(box.back, at: [[-146.85 mm, row], [-169.15 mm, row]], d: 3.2 mm, depth: 4 mm)
+  frame corner = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

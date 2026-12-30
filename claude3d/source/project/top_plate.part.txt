@@ -1,0 +1,11 @@
+partdown 3
+part "Top plate with saddle holes" {
+  material "6061-T6"
+  color "#aeb4ba"
+  made by saw then drill then thread
+  // Drawn where it sits in the microscope: top face at zero height.
+  sketch plan on xy { outline = rect(200 mm, 200 mm) }
+  plate = extrude(plan, 10 mm, down: true)
+  // The two new M3 holes for the cable saddle, tapped right through.
+  saddle_taps = hole(plate.top, at: [[-43 mm, -9.5 mm], [-43 mm, 9.5 mm]], thread: "M3")
+}

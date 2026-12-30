@@ -1,0 +1,20 @@
+partdown 3
+part "Slot 8 T-nut" {
+  material "1018 steel"
+  color "#8e959c"
+  bought
+  designation "Slot 8 T-nut, M{d:mm}, for 30 mm profile"
+  param d = 6 mm in 3..6 mm "Thread size"
+  // rough: outline of a common slide-in nut. Makers differ by a few tenths.
+  sketch section on xz(-8 mm) {
+    body = polygon([[-7.5 mm, -2.1 mm], [-7.5 mm, -4.3 mm], [-5.8 mm, -6.3 mm], [5.8 mm, -6.3 mm], [7.5 mm, -4.3 mm], [7.5 mm, -2.1 mm]])
+    neck = rect(7.8 mm, 2.1 mm, center: [0, -1.55 mm])
+    outline = body + neck
+  }
+  // Slides in the slot along Y and pulls up against its lips.
+  nut = extrude(section, 16 mm)
+  sketch bore_plan on xy { bore = circle(d: d) }
+  // The thread, drawn at the screw's outer size.
+  bore = cut(bore_plan)
+  frame face = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

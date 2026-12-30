@@ -1,0 +1,23 @@
+partdown 3
+part "Socket cap screw" {
+  material "304 stainless"
+  color "#b9bec4"
+  bought
+  designation "ISO 4762 M{d:mm} x {length:mm} A2"
+  param d = 3 mm in 2..6 mm "Thread size"
+  param length = 8 mm in 3..20 mm "Length under the head"
+  param head_d = 5.5 mm in 3.8..10 mm "Head diameter"
+  param hex = 2.5 mm in 1.5..5 mm "Hex key"
+  sketch shank_plan on xy { rod = circle(d: d) }
+  // The threaded shank, drawn plain at the thread's outer size.
+  shank = extrude(shank_plan, length, down: true)
+  sketch head_plan on xy { disc = circle(d: head_d) }
+  // The head is as tall as the thread is wide.
+  head = extrude(head_plan, d)
+  // Rounds the head's rim.
+  head_rim = fillet(edges(head.top, head.sides), d / 12)
+  sketch key_plan on head.top { key = ngon(6, across: hex) }
+  // Takes the hex key.
+  socket = cut(key_plan, depth: d / 2)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

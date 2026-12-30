@@ -1,0 +1,12 @@
+partdown 3
+part "Small M2 washer" {
+  material "304 stainless"
+  color "#c9cdd2"
+  bought
+  designation "ISO 7092 M2 A2"
+  param thick = 0.3 mm in 0.2..0.5 mm "Thickness"
+  sketch plan on xy { ring = circle(d: 4.5 mm) - circle(d: 2.2 mm) }
+  // Spreads the screw's load on thin aluminium.
+  washer = extrude(plan, thick)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

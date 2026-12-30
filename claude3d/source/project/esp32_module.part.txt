@@ -1,0 +1,21 @@
+partdown 3
+part "ESP32-S3 module" {
+  material "FR4" (density: 1850 kg/m3)
+  color "#2b3f5c"
+  bought
+  designation "ESP32-S3-DevKitC-1 with header sockets"
+  // Board and header positions from Espressif's drawing, version 1.1.
+  sketch plan on xy(8.5 mm) { outline = rect(25.4 mm, 62.74 mm, center: [0, 31.37 mm]) + rect(18 mm, 8 mm, center: [0, 65 mm]) }
+  board = extrude(plan, 1.6 mm)
+  sketch header_plan on xy { rows = rect(2.5 mm, 55.9 mm, center: [-11.43 mm, 34.67 mm]) + rect(2.5 mm, 55.9 mm, center: [11.43 mm, 34.67 mm]) }
+  // Sockets on the carrier board, so that the module can be swapped.
+  headers = extrude(header_plan, 8.6 mm)
+  sketch usb_plan on board.top { sockets = rect(9 mm, 7.4 mm, center: [-6.5 mm, 2.7 mm], corner: 0.5 mm) + rect(9 mm, 7.4 mm, center: [6.5 mm, 2.7 mm], corner: 0.5 mm) }
+  usb = extrude(usb_plan, 3.2 mm)
+  sketch can_plan on board.top { can = rect(18 mm, 20 mm, center: [0, 52 mm], corner: 0.5 mm) }
+  radio_can = extrude(can_plan, 3.1 mm)
+  color usb "#c5cad0"
+  color radio_can "#c5cad0"
+  color headers "#3a3f45"
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

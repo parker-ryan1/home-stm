@@ -1,0 +1,38 @@
+Qty,Refs,Value,Footprint,Notes
+1,J1,ESP32-S3-DevKitC-1 left row,HDR22,22-way 2.54 mm socket
+1,J2,ESP32-S3-DevKitC-1 right row,HDR22,22-way 2.54 mm socket
+3,R1 R2 R4,33R,0805,1%
+1,U1,AD5761RBRUZ,TSSOP16,"BIAS output, internal reference"
+22,C50 C51 C53 C55 C56 C58 C60 C61 C63 C65 C66 C68 C70 C71 C73 C32 C33 C38 C39 C40 C42 C47,100n 50V,0805,X7R
+5,C52 C57 C62 C67 C72,10n 50V,0805,C0G or X7R
+8,R10 R11 R12 R13 R14 R5 R6 R42,10k,0805,1%
+1,U2,AD5761RBRUZ,TSSOP16,"X output, internal reference"
+1,U3,AD5761RBRUZ,TSSOP16,"Y output, internal reference"
+1,U4,AD5761RBRUZ,TSSOP16,"Z output, internal reference"
+1,U5,AD5761RBRUZ,TSSOP16,"SLD output, internal reference"
+1,U6,ADS8685IPWR,TSSOP16,"tunnel current, +-2.56 V"
+4,C1 C4 C7 C30,1u 25V,0805,X7R
+4,C2 C5 C8 C31,10u 10V,0805,X5R
+1,C3,4.7u 10V,0805,X5R
+1,C6,4.7n 50V C0G,0805,low-pass with R3
+1,R3,1k,0805,0.1%
+1,U7,MC78L05ABDG,SOIC8,"5 V, 100 mA linear regulator, SOIC-8"
+1,U8,OPA4277UA,SOIC14,"X and Y inverters, two spare"
+16,R20 R21 R22 R23 R24 R25 R26 R27 R28 R29 R30 R31 R32 R33 R34 R35,10k 0.1%,0805,"0.1%, 25 ppm"
+1,U9,OPA4277UA,SOIC14,four mixers
+4,C34 C35 C36 C37,3.3n 50V C0G,0805,5%
+4,R36 R37 R38 R39,100R,0805,1%
+1,U10,BUF634AIDR,SOIC8,slider driver; BW pin left open: low-current mode
+4,C41 C43 C45 C46,10u 25V,1206,X5R
+1,R40,10R 1/4W,1206,"1%, 1206"
+1,R41,1k,0805,1%
+1,C44,10n 50V,0805,C0G
+1,J3,screw terminal 5.08,TERM3,"+15 V, 0 V, -15 V in"
+2,F1 F2,"0.2 A hold, 30 V",1812,resettable fuse
+2,D1 D2,SS14,SMA,pin 1 = cathode band
+1,J4,pins to BNC 1,HDR2,tunnel signal in
+1,J5,pins to BNC 2,HDR2,bias out
+1,J6,pins to 9-way D,HDR9,scanner and slider
+1,J7,pins to preamp socket,HDR3,preamp power
+1,J8,pins to STOP,HDR2,
+1,J9,chassis tag,HDR1,to the box's ground stud

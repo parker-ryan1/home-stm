@@ -1,0 +1,11 @@
+partdown 3
+part "Slider bed" {
+  material "304 stainless"
+  color "#c77d3b"
+  bought
+  designation ""
+  sketch plan on xy(8 mm) { outline = rect(15 mm, 7 mm, center: [17.1 mm, 0]) }
+  bed = extrude(plan, 2 mm)
+  // Hole spacing 5 mm and thread depth 2 mm at most, from IKO's catalog.
+  taps = hole(bed.bottom, at: [[14.6 mm, 0], [19.6 mm, 0]], thread: "M2")
+}

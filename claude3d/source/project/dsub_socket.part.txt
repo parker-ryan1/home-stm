@@ -1,0 +1,21 @@
+partdown 3
+part "Nine-way D-sub socket" {
+  material "1018 steel"
+  color "#c3c8ce"
+  bought
+  designation "DE-9 socket, solder cup, with screwlocks"
+  sketch flange_plan on xy { flange = rect(30.8 mm, 12.5 mm, corner: 1 mm) }
+  flange = extrude(flange_plan, 0.8 mm)
+  sketch shell_plan on flange.top { shell = polygon([[-8.2 mm, -3.95 mm], [8.2 mm, -3.95 mm], [9.6 mm, 3.95 mm], [-9.6 mm, 3.95 mm]], corner: 2 mm) }
+  shell = extrude(shell_plan, 6 mm)
+  sketch back_plan on xy { back = rect(19.6 mm, 10.4 mm, corner: 1.8 mm) }
+  back = extrude(back_plan, 10 mm, down: true)
+  pins_top = hole(shell.end, at: row(from: [-5.54 mm, 1.42 mm], to: [5.54 mm, 1.42 mm], count: 5), d: 1.1 mm, depth: 5 mm)
+  pins_low = hole(shell.end, at: row(from: [-4.16 mm, -1.42 mm], to: [4.16 mm, -1.42 mm], count: 4), d: 1.1 mm, depth: 5 mm)
+  sketch lock_plan on flange.top { locks = repeat(ngon(6, across: 4.8 mm), at: [[-12.5 mm, 0], [12.5 mm, 0]]) }
+  locks = extrude(lock_plan, 5 mm)
+  sketch stud_plan on xy { studs = repeat(circle(d: 2.8 mm), at: [[-12.5 mm, 0], [12.5 mm, 0]]) }
+  studs = extrude(stud_plan, 6 mm, down: true)
+  color shell.end "#3a3f45"
+  frame panel = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

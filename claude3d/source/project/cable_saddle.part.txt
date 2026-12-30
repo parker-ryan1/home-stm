@@ -1,0 +1,21 @@
+partdown 3
+part "Cable saddle" {
+  material "Tough resin" (density: 1180 kg/m3)
+  color "#4f86b8"
+  made by print(process: "SLA")
+  or made by print, material "PETG"
+  param cable = 3 mm in 2..4 mm "Cable diameter"
+  param squeeze = 0.4 mm in 0.2..0.6 mm "Squeeze on the cable"
+  let half_span = 9.5 mm
+  sketch front_view on yz(-7 mm) {
+    middle = rect(13 mm, 8 mm, center: [0, 4 mm], corner: [0, 0, 1.5 mm, 1.5 mm])
+    ears = rect(27 mm, 5 mm, center: [0, 2.5 mm], corner: [0, 0, 1 mm, 1 mm])
+    channel = path([-cable / 2 - 0.1 mm, -1 mm], line([cable / 2 + 0.1 mm, -1 mm]), line([cable / 2 + 0.1 mm, cable / 2 - squeeze]), arc([-cable / 2 - 0.1 mm, cable / 2 - squeeze], through: [0, cable - squeeze]))
+    outline = middle + ears - repeat(channel, at: [[-4 mm, 0], [0, 0], [4 mm, 0]])
+  }
+  // One pull-relief bar for three cables, each in its own groove.
+  saddle = extrude(front_view, 14 mm)
+  // Two M3 screws hold it down.
+  screws = hole(saddle.bottom, at: [[0, -half_span], [0, half_span]], d: 3.4 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

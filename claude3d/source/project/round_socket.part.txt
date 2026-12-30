@@ -1,0 +1,22 @@
+partdown 3
+part "Round panel socket" {
+  material "360 brass"
+  color "#bfc5cb"
+  bought
+  designation "GX12 panel socket, 4-pin"
+  param body_d = 12 mm in 10..16 mm "Body diameter"
+  param pins: count = 4 in 3..7 "Pins"
+  sketch flange_plan on xy { flange = circle(d: body_d + 3 mm) }
+  flange = extrude(flange_plan, 2 mm)
+  sketch front_plan on flange.top { ring = circle(d: body_d - 0.5 mm) }
+  front = extrude(front_plan, 6 mm)
+  mouth = hole(front.end, at: [0, 0], d: body_d - 3 mm, depth: 5 mm)
+  sketch pin_plan on mouth.floor { pin_dots = spin(circle(d: 1.2 mm, center: [2.6 mm, 0]), count: pins) }
+  pin_dots = extrude(pin_plan, 4 mm)
+  sketch back_plan on xy { back = circle(d: body_d) }
+  back = extrude(back_plan, 12 mm, down: true)
+  sketch nut_plan on xy(-2.5 mm) { nut = ngon(6, across: body_d + 3 mm) }
+  nut = extrude(nut_plan, 2.5 mm, down: true)
+  color mouth.floor "#3a3f45"
+  frame panel = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

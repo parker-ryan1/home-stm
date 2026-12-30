@@ -1,0 +1,11 @@
+partdown 3
+part "Slider carriage" {
+  material "304 stainless"
+  color "#c77d3b"
+  bought
+  designation "Miniature slider BSP715, 9 mm stroke"
+  sketch plan on xy(10 mm) { outline = rect(15 mm, 7 mm, center: [14.6 mm, 0]) }
+  carriage = extrude(plan, 2 mm)
+  // Hole spacing 5 mm and thread depth 1 mm at most, from IKO's catalog.
+  taps = hole(carriage.top, at: [[12.1 mm, 0], [17.1 mm, 0]], thread: "M2")
+}

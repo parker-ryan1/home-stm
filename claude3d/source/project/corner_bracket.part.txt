@@ -1,0 +1,24 @@
+partdown 3
+part "28 mm corner bracket" {
+  material "6061-T6"
+  color "#d0d4d8"
+  bought
+  designation "Corner bracket 28 x 28 x 28, slot 8, die-cast"
+  let size = 28 mm
+  param leg = 4 mm in 3..5 mm "Leg thickness"
+  param screw_at = 17 mm in 16..18 mm "Screw distance from the corner"
+  sketch side_view on xz(-14 mm) {
+    outline = polygon([[0, 0], [size, 0], [size, leg], [leg, size], [0, size]])
+  }
+  // The outside of the bracket, with its sloping edge.
+  block = extrude(side_view, size)
+  sketch room_plan on xz(11 mm) {
+    room = polygon([[leg, leg], [40 mm, leg], [40 mm, 40 mm], [leg, 40 mm]], corner: [1.5 mm, 0, 0, 0])
+  }
+  // Leaves two 3 mm side webs, and room for the screw heads between them.
+  room = cut(room_plan, depth: 22 mm)
+  // Holes for the M6 screws, one in each leg.
+  foot_hole = hole(block.bottom, at: [screw_at, 0], d: 6.6 mm)
+  wall_hole = hole(block.left, at: [0, screw_at], d: 6.6 mm)
+  frame corner = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

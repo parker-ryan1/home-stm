@@ -1,0 +1,19 @@
+partdown 3
+part "Box lid" {
+  material "Aluminium casting alloy" (density: 2700 kg/m3)
+  color "#c2c8ce"
+  bought
+  or made by machine, material "6061-T6"
+  designation ""
+  sketch plan on xy { outline = rect(188 mm, 120 mm, center: [94 mm, 60 mm], corner: 6 mm) }
+  lid = extrude(plan, 4 mm)
+  soft_rim = fillet(edges(lid.top, lid.sides), 1.5 mm)
+  screws = hole(lid.top, at: [[7 mm, 7 mm], [181 mm, 7 mm], [7 mm, 113 mm], [181 mm, 113 mm]], d: 3.4 mm)
+  sketch label_plan on lid.top {
+    title = text("STM DRIVE", height: 8 mm, font: bold, at: [94 mm, 62 mm], align: center)
+    note = text("LOW VOLTAGE ONLY", height: 5 mm, font: sans, at: [94 mm, 48 mm], align: center)
+  }
+  // Engraved, so nobody wires mains into it.
+  label = cut(label_plan, depth: 0.3 mm)
+  frame corner = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

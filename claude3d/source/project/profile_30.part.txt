@@ -1,0 +1,18 @@
+partdown 3
+part "30 mm aluminium profile" {
+  material "6061-T6"
+  color "#a9afb5"
+  bought
+  designation "Aluminium profile 30 x 30, slot 8, {length:mm}"
+  param length = 400 mm in 100..600 mm "Length"
+  let half = [[4.1 mm, 16 mm], [4.1 mm, 13 mm], [8.25 mm, 13 mm], [8.25 mm, 10.5 mm], [4.5 mm, 6 mm], [-4.5 mm, 6 mm], [-8.25 mm, 10.5 mm], [-8.25 mm, 13 mm], [-4.1 mm, 13 mm], [-4.1 mm, 16 mm]]
+  sketch section on xy {
+    bar = rect(30 mm, 30 mm, corner: 1.5 mm)
+    slot_shape = polygon(half)
+    centre = circle(d: 6.8 mm)
+    outline = bar - spin(slot_shape, count: 4) - centre
+  }
+  // rough: a common slot 8 outline. Makers differ slightly.
+  bar = extrude(section, length)
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

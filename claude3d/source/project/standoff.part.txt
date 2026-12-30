@@ -1,0 +1,11 @@
+partdown 3
+part "Board standoff" {
+  material "360 brass"
+  color "#d3b25a"
+  bought
+  designation "M3 x 8 hex standoff, female both ends"
+  sketch plan on xy { outline = ngon(6, across: 5.5 mm) - circle(d: 3 mm) }
+  // The thread is drawn at the screw's outer size.
+  body = extrude(plan, 8 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

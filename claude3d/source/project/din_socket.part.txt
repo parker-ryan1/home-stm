@@ -1,0 +1,14 @@
+partdown 3
+part "Supply socket" {
+  material "1018 steel"
+  color "#c3c8ce"
+  bought
+  designation "DIN 5-pin 180 degree panel socket"
+  sketch flange_plan on xy { flange = slot(from: [-11.15 mm, 0], to: [11.15 mm, 0], width: 7 mm) + circle(d: 18 mm) }
+  flange = extrude(flange_plan, 1 mm)
+  sketch back_plan on xy { back = circle(d: 15 mm) }
+  back = extrude(back_plan, 14 mm, down: true)
+  pins = hole(flange.top, at: ring(center: [0, 0], d: 7.5 mm, count: 5, start: 0 deg), d: 1.6 mm, depth: 8 mm)
+  ear_holes = hole(flange.top, at: [[-11.15 mm, 0], [11.15 mm, 0]], d: 3.2 mm)
+  frame panel = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

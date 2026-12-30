@@ -1,0 +1,3776 @@
+{
+ "units": "mm",
+ "axes": "same as stm/scripts/parts.py, sample gap g = 1; table_screws move with g",
+ "file": "new_parts.step",
+ "total_bodies": 198,
+ "note": "Positions are the origin of each part in the assembly, with its z and x directions. For screws the origin is under the head and z points out of the head. STEP bodies come in this order. Screws are drawn at thread outer size.",
+ "not_in_new_parts_step": {
+  "profile_30_slot8_400/385.step": "slotted profile to swap for the solid Rail/Crossbar (10 of 400) and Post (4 of 385) bodies",
+  "top_plate.step": "replaces Plate 3, already in assembly position",
+  "preamp_board.step": "replaces the plain Preamp board body, already in assembly position"
+ },
+ "parts": [
+  {
+   "name": "base_screws",
+   "file": "socket_screw.part",
+   "size": "d: 3 mm, head_d: 5.5 mm, hex: 2.5 mm, length: 8 mm",
+   "count": 4,
+   "positions": [
+    {
+     "origin": [
+      -19.5,
+      -17.5,
+      3.3
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -19.5,
+      17.5,
+      3.3
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -12.5,
+      -17.5,
+      3.3
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -12.5,
+      17.5,
+      3.3
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Base to scanner block, from below",
+   "intended_overlap": "thread in Scanner block's tapped hole (drawn at tap-drill size), z 6..11.3, 5.3 deep, hole to z 13",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "slider_washers",
+   "file": "small_washer.part",
+   "size": "",
+   "count": 2,
+   "positions": [
+    {
+     "origin": [
+      14.6,
+      0,
+      5.7
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      19.6,
+      0,
+      5.7
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Under the base's web, in the pocket",
+   "intended_overlap": "",
+   "step_product_name": "Small M2 washer"
+  },
+  {
+   "name": "slider_screws",
+   "file": "socket_screw.part",
+   "size": "d: 2 mm, head_d: 3.8 mm, hex: 1.5 mm, length: 4 mm",
+   "count": 2,
+   "positions": [
+    {
+     "origin": [
+      14.6,
+      0,
+      5.7
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      19.6,
+      0,
+      5.7
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Base to slider bed, from below",
+   "intended_overlap": "thread in Slider bed's tapped hole (drawn at tap-drill size), z 8..9.7; the bed is drawn with no holes",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "table_screws",
+   "file": "socket_screw.part",
+   "size": "d: 2 mm, head_d: 3.8 mm, hex: 1.5 mm, length: 3 mm",
+   "count": 2,
+   "positions": [
+    {
+     "origin": [
+      12.1,
+      0,
+      14
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      17.1,
+      0,
+      14
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Sample table to slider carriage, moves with the gap",
+   "intended_overlap": "thread in Slider carriage's tapped hole (drawn at tap-drill size), z 11..12; the carriage is drawn with no holes",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "preamp_screws",
+   "file": "socket_screw.part",
+   "size": "d: 2 mm, head_d: 3.8 mm, hex: 1.5 mm, length: 5 mm",
+   "count": 4,
+   "positions": [
+    {
+     "origin": [
+      -17,
+      -12,
+      12.5
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -17,
+      -12,
+      25.5
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -17,
+      12,
+      12.5
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -17,
+      12,
+      25.5
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "note": "Preamp board to scanner block",
+   "intended_overlap": "thread in Scanner block's tapped hole (drawn at tap-drill size), x -16..-12, 4 deep, hole to x -11",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "carrier_screws",
+   "file": "socket_screw.part",
+   "size": "d: 2 mm, head_d: 3.8 mm, hex: 1.5 mm, length: 6 mm",
+   "count": 4,
+   "positions": [
+    {
+     "origin": [
+      -6.6,
+      -9,
+      9.5
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -6.6,
+      -9,
+      26.5
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -6.6,
+      9,
+      9.5
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -6.6,
+      9,
+      26.5
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "note": "Scanner carrier to scanner block",
+   "intended_overlap": "thread in Scanner block's tapped hole (drawn at tap-drill size), x -12.6..-9.6, 3 deep, hole to x -14",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "lid_screws",
+   "file": "socket_screw.part",
+   "size": "d: 2 mm, head_d: 3.8 mm, hex: 1.5 mm, length: 6 mm",
+   "count": 4,
+   "positions": [
+    {
+     "origin": [
+      -24,
+      -17.5,
+      17
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -24,
+      -17.5,
+      28
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -24,
+      17.5,
+      17
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -24,
+      17.5,
+      28
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "note": "Preamp lid to scanner block",
+   "intended_overlap": "thread in Scanner block's tapped hole (drawn at tap-drill size), x -22..-18, 4 deep, hole to x -16",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "terminal_spacers",
+   "file": "terminal_spacer.part",
+   "size": "",
+   "count": 2,
+   "positions": [
+    {
+     "origin": [
+      8,
+      -14.5,
+      6
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      18,
+      -14.5,
+      6
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Same part as stm/printing/terminal_spacer.stl, which the old assembly left out",
+   "intended_overlap": "",
+   "step_product_name": "Terminal spacer"
+  },
+  {
+   "name": "terminal_screws",
+   "file": "socket_screw.part",
+   "size": "d: 2 mm, head_d: 3.8 mm, hex: 1.5 mm, length: 8 mm",
+   "count": 2,
+   "positions": [
+    {
+     "origin": [
+      8,
+      -14.5,
+      9.6
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      18,
+      -14.5,
+      9.6
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Terminal board to base",
+   "intended_overlap": "thread in Base's tapped hole (drawn at tap-drill size), z 1.6..6, 4.4 deep, hole to z 1",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "ground_washer",
+   "file": "small_washer.part",
+   "size": "",
+   "count": 1,
+   "positions": [
+    {
+     "origin": [
+      24,
+      -19,
+      6
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Stands in for the solder tag",
+   "intended_overlap": "",
+   "step_product_name": "Small M2 washer"
+  },
+  {
+   "name": "ground_screw",
+   "file": "socket_screw.part",
+   "size": "d: 2 mm, head_d: 3.8 mm, hex: 1.5 mm, length: 4 mm",
+   "count": 1,
+   "positions": [
+    {
+     "origin": [
+      24,
+      -19,
+      6.3
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Ground stud on the base",
+   "intended_overlap": "thread in Base's tapped hole (drawn at tap-drill size), z 2.3..6, 3.7 deep, hole to z 1",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "brackets",
+   "file": "corner_bracket.part",
+   "size": "",
+   "count": 24,
+   "positions": [
+    {
+     "origin": [
+      -200,
+      -215,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      -200,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      -215,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      -200,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      215,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      200,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      215,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      200,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      200,
+      -215,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      -200,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      200,
+      -215,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      -200,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      200,
+      215,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      200,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      200,
+      215,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      200,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      -150,
+      225
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      -120,
+      225
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      120,
+      225
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      150,
+      225
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      200,
+      -150,
+      225
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      200,
+      -120,
+      225
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      200,
+      120,
+      225
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      200,
+      150,
+      225
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Two for each rail end's post joint side; 16 at the posts, 8 at the crossbars",
+   "intended_overlap": "",
+   "step_product_name": "28 mm corner bracket"
+  },
+  {
+   "name": "bracket_screws",
+   "file": "socket_screw.part",
+   "size": "d: 6 mm, head_d: 10 mm, hex: 5 mm, length: 12 mm",
+   "count": 48,
+   "positions": [
+    {
+     "origin": [
+      -183,
+      -215,
+      -111
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -196,
+      -215,
+      -98
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      -183,
+      -111
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      -196,
+      -98
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      -215,
+      206
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -196,
+      -215,
+      193
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      -183,
+      206
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      -196,
+      193
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      215,
+      -111
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -196,
+      215,
+      -98
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      183,
+      -111
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      196,
+      -98
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      215,
+      206
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -196,
+      215,
+      193
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      183,
+      206
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      196,
+      193
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      183,
+      -215,
+      -111
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      196,
+      -215,
+      -98
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      215,
+      -183,
+      -111
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      -196,
+      -98
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      183,
+      -215,
+      206
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      196,
+      -215,
+      193
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      215,
+      -183,
+      206
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      -196,
+      193
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      183,
+      215,
+      -111
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      196,
+      215,
+      -98
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      215,
+      183,
+      -111
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      196,
+      -98
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      183,
+      215,
+      206
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      196,
+      215,
+      193
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      215,
+      183,
+      206
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      196,
+      193
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      -154,
+      225
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -196,
+      -167,
+      225
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      -116,
+      225
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -196,
+      -103,
+      225
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      116,
+      225
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -196,
+      103,
+      225
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      154,
+      225
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -196,
+      167,
+      225
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      183,
+      -154,
+      225
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      196,
+      -167,
+      225
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      183,
+      -116,
+      225
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      196,
+      -103,
+      225
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      183,
+      116,
+      225
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      196,
+      103,
+      225
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      183,
+      154,
+      225
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      196,
+      167,
+      225
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "note": "M6 x 12 in every bracket leg",
+   "intended_overlap": "8 mm into the slot. No overlap with the slotted profile; overlaps the solid 30 x 30 bars of stm-assembly.sc by design",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "bracket_nuts",
+   "file": "slot_nut.part",
+   "size": "d: 6 mm",
+   "count": 48,
+   "positions": [
+    {
+     "origin": [
+      -183,
+      -215,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      -215,
+      -98
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      -183,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      -200,
+      -98
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      -215,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      -215,
+      193
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      -183,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      -200,
+      193
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      215,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      215,
+      -98
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      183,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      200,
+      -98
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      215,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      215,
+      193
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      183,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      200,
+      193
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      183,
+      -215,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      200,
+      -215,
+      -98
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      -183,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      -200,
+      -98
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      183,
+      -215,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      200,
+      -215,
+      193
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      -183,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      -200,
+      193
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      183,
+      215,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      200,
+      215,
+      -98
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      183,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      200,
+      -98
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      183,
+      215,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      200,
+      215,
+      193
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      183,
+      210
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      215,
+      200,
+      193
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      -150,
+      225
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      -167,
+      225
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      -120,
+      225
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      -103,
+      225
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      120,
+      225
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      103,
+      225
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      -183,
+      150,
+      225
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      -200,
+      167,
+      225
+     ],
+     "z": [
+      1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      183,
+      -150,
+      225
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      200,
+      -167,
+      225
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      183,
+      -120,
+      225
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      200,
+      -103,
+      225
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      183,
+      120,
+      225
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "origin": [
+      200,
+      103,
+      225
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      183,
+      150,
+      225
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      -1
+     ]
+    },
+    {
+     "origin": [
+      200,
+      167,
+      225
+     ],
+     "z": [
+      -1,
+      0,
+      0
+     ],
+     "x": [
+      0,
+      0,
+      1
+     ]
+    }
+   ],
+   "note": "Slot nuts behind every bracket screw",
+   "intended_overlap": "sits inside the profile's slot, so it overlaps only the solid stand-in bars",
+   "step_product_name": "Slot 8 T-nut"
+  },
+  {
+   "name": "catch_blocks",
+   "file": "catch_block.part",
+   "size": "",
+   "count": 4,
+   "positions": [
+    {
+     "origin": [
+      -95,
+      -95,
+      -145
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -95,
+      95,
+      -145
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      95,
+      -95,
+      -145
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      95,
+      95,
+      -145
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "On the bench under the tray",
+   "intended_overlap": "",
+   "step_product_name": "Catch block"
+  },
+  {
+   "name": "catch_pads",
+   "file": "catch_pad.part",
+   "size": "",
+   "count": 4,
+   "positions": [
+    {
+     "origin": [
+      -95,
+      -95,
+      -127
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -95,
+      95,
+      -127
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      95,
+      -95,
+      -127
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      95,
+      95,
+      -127
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Glued on the blocks. 5 mm below the tray",
+   "intended_overlap": "",
+   "step_product_name": "Catch pad"
+  },
+  {
+   "name": "cable_saddles",
+   "file": "cable_saddle.part",
+   "size": "",
+   "count": 2,
+   "positions": [
+    {
+     "origin": [
+      -43,
+      0,
+      0
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      0,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "First on the top plate, second on the left bottom rail",
+   "intended_overlap": "",
+   "step_product_name": "Cable saddle"
+  },
+  {
+   "name": "plate_saddle_screws",
+   "file": "socket_screw.part",
+   "size": "d: 3 mm, head_d: 5.5 mm, hex: 2.5 mm, length: 12 mm",
+   "count": 2,
+   "positions": [
+    {
+     "origin": [
+      -43,
+      -9.5,
+      5
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -43,
+      9.5,
+      5
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Saddle to top plate",
+   "intended_overlap": "needs two NEW M3 tapped holes in Isolation plate 3 at (-43, -9.5) and (-43, 9.5), tapped through (see top_plate.step); overlaps the undrilled plate z -7..0",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "rail_saddle_screws",
+   "file": "socket_screw.part",
+   "size": "d: 3 mm, head_d: 5.5 mm, hex: 2.5 mm, length: 12 mm",
+   "count": 2,
+   "positions": [
+    {
+     "origin": [
+      -215,
+      -9.5,
+      -110
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      9.5,
+      -110
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Saddle to rail",
+   "intended_overlap": "7 mm into the slot; overlaps the solid stand-in rail",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "rail_saddle_nuts",
+   "file": "slot_nut.part",
+   "size": "d: 3 mm",
+   "count": 2,
+   "positions": [
+    {
+     "origin": [
+      -215,
+      -9.5,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      -215,
+      9.5,
+      -115
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "M3 slot nuts",
+   "intended_overlap": "inside the slot; overlaps the solid stand-in rail",
+   "step_product_name": "Slot 8 T-nut"
+  },
+  {
+   "name": "box_body",
+   "file": "box_body.part",
+   "size": "",
+   "count": 1,
+   "positions": [
+    {
+     "origin": [
+      260,
+      -60,
+      -141
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Bought box, drilled by hand",
+   "intended_overlap": "",
+   "step_product_name": "Electronics box"
+  },
+  {
+   "name": "box_lid",
+   "file": "box_lid.part",
+   "size": "",
+   "count": 1,
+   "positions": [
+    {
+     "origin": [
+      260,
+      -60,
+      -89
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Bought with the box",
+   "intended_overlap": "",
+   "step_product_name": "Box lid"
+  },
+  {
+   "name": "box_lid_screws",
+   "file": "socket_screw.part",
+   "size": "d: 3 mm, head_d: 5.5 mm, hex: 2.5 mm, length: 12 mm",
+   "count": 4,
+   "positions": [
+    {
+     "origin": [
+      267,
+      -53,
+      -85
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      441,
+      -53,
+      -85
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      267,
+      53,
+      -85
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      441,
+      53,
+      -85
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Lid screws",
+   "intended_overlap": "thread in Electronics box's corner posts, 8 deep of 12",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "box_feet",
+   "file": "box_foot.part",
+   "size": "",
+   "count": 4,
+   "positions": [
+    {
+     "origin": [
+      274,
+      -36,
+      -141
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      434,
+      -36,
+      -141
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      274,
+      40,
+      -141
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      434,
+      40,
+      -141
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Stick-on feet",
+   "intended_overlap": "",
+   "step_product_name": "Rubber foot"
+  },
+  {
+   "name": "board_standoffs",
+   "file": "standoff.part",
+   "size": "",
+   "count": 4,
+   "positions": [
+    {
+     "origin": [
+      280,
+      -50,
+      -138.5
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      428,
+      -50,
+      -138.5
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      280,
+      26,
+      -138.5
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      428,
+      26,
+      -138.5
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Under the carrier board",
+   "intended_overlap": "",
+   "step_product_name": "Board standoff"
+  },
+  {
+   "name": "standoff_low_screws",
+   "file": "socket_screw.part",
+   "size": "d: 3 mm, head_d: 5.5 mm, hex: 2.5 mm, length: 6 mm",
+   "count": 4,
+   "positions": [
+    {
+     "origin": [
+      280,
+      -50,
+      -141
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      428,
+      -50,
+      -141
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      280,
+      26,
+      -141
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      428,
+      26,
+      -141
+     ],
+     "z": [
+      0,
+      0,
+      -1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Through the box floor",
+   "intended_overlap": "",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "standoff_top_screws",
+   "file": "socket_screw.part",
+   "size": "d: 3 mm, head_d: 5.5 mm, hex: 2.5 mm, length: 5 mm",
+   "count": 4,
+   "positions": [
+    {
+     "origin": [
+      280,
+      -50,
+      -128.9
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      428,
+      -50,
+      -128.9
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      280,
+      26,
+      -128.9
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      428,
+      26,
+      -128.9
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Through the board",
+   "intended_overlap": "",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "carrier",
+   "file": "carrier_board.part",
+   "size": "",
+   "count": 1,
+   "positions": [
+    {
+     "origin": [
+      260,
+      -60,
+      -130.5
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "The designed board, with its parts as blocks",
+   "intended_overlap": "",
+   "step_product_name": "Carrier board"
+  },
+  {
+   "name": "controller",
+   "file": "esp32_module.part",
+   "size": "",
+   "count": 1,
+   "positions": [
+    {
+     "origin": [
+      312.75,
+      -56,
+      -128.9
+     ],
+     "z": [
+      0,
+      0,
+      1
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "USB sockets face the front opening",
+   "intended_overlap": "",
+   "step_product_name": "ESP32-S3 module"
+  },
+  {
+   "name": "signal_sockets",
+   "file": "bnc_socket.part",
+   "size": "",
+   "count": 2,
+   "positions": [
+    {
+     "origin": [
+      285,
+      60,
+      -109
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      310,
+      60,
+      -109
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Tunnel signal, then bias",
+   "intended_overlap": "",
+   "step_product_name": "BNC socket"
+  },
+  {
+   "name": "scanner_socket",
+   "file": "dsub_socket.part",
+   "size": "",
+   "count": 1,
+   "positions": [
+    {
+     "origin": [
+      348,
+      60,
+      -109
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Four quadrants and slider drive",
+   "intended_overlap": "",
+   "step_product_name": "Nine-way D-sub socket"
+  },
+  {
+   "name": "preamp_socket",
+   "file": "round_socket.part",
+   "size": "",
+   "count": 1,
+   "positions": [
+    {
+     "origin": [
+      385,
+      60,
+      -109
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Preamp power, 4-pin",
+   "intended_overlap": "",
+   "step_product_name": "Round panel socket"
+  },
+  {
+   "name": "supply_socket",
+   "file": "din_socket.part",
+   "size": "",
+   "count": 1,
+   "positions": [
+    {
+     "origin": [
+      418,
+      60,
+      -109
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "+-15 V and 5 V in, low voltage",
+   "intended_overlap": "",
+   "step_product_name": "Supply socket"
+  },
+  {
+   "name": "supply_screws",
+   "file": "socket_screw.part",
+   "size": "d: 3 mm, head_d: 5.5 mm, hex: 2.5 mm, length: 10 mm",
+   "count": 2,
+   "positions": [
+    {
+     "origin": [
+      406.85,
+      61,
+      -109
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      429.15,
+      61,
+      -109
+     ],
+     "z": [
+      0,
+      1,
+      0
+     ],
+     "x": [
+      -1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Supply socket's screws",
+   "intended_overlap": "",
+   "step_product_name": "Socket cap screw"
+  },
+  {
+   "name": "supply_nuts",
+   "file": "panel_nut.part",
+   "size": "",
+   "count": 2,
+   "positions": [
+    {
+     "origin": [
+      406.85,
+      57.5,
+      -109
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "origin": [
+      429.15,
+      57.5,
+      -109
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "Inside the panel",
+   "intended_overlap": "",
+   "step_product_name": "M3 nut"
+  },
+  {
+   "name": "stop",
+   "file": "stop_button.part",
+   "size": "",
+   "count": 1,
+   "positions": [
+    {
+     "origin": [
+      410,
+      -60,
+      -109
+     ],
+     "z": [
+      0,
+      -1,
+      0
+     ],
+     "x": [
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "note": "To ESP32 pin 16 and ground",
+   "intended_overlap": "",
+   "step_product_name": "STOP button"
+  }
+ ]
+}

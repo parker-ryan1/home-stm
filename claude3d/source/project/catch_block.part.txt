@@ -1,0 +1,15 @@
+partdown 3
+part "Catch block" {
+  material "Birch plywood" (density: 680 kg/m3)
+  color "#d3ab74"
+  made by saw then drill
+  or made by print, material "PETG"
+  param side = 50 mm in 40..60 mm "Side"
+  param height = 18 mm in 15..20 mm "Height"
+  sketch plan on xy { outline = rect(side, side, corner: 2 mm) }
+  // Stands on the bench under the tray, stuck down with double-sided tape.
+  block = extrude(plan, height)
+  // Takes the splinters off the top edge.
+  top_edge = chamfer(edges(block.top, block.sides), 0.8 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

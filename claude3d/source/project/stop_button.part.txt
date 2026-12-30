@@ -1,0 +1,12 @@
+partdown 3
+part "STOP button" {
+  material "ABS"
+  color "#c8372d"
+  bought
+  designation "16 mm push button, red, momentary"
+  sketch half on xz { outline = polygon([[0, -22 mm], [7.8 mm, -22 mm], [7.8 mm, 0], [9.5 mm, 0], [9.5 mm, 2 mm], [6.5 mm, 2 mm], [6.5 mm, 6 mm], [0, 6 mm]]) }
+  body = revolve(half, axis: y)
+  sketch nut_plan on xy(-2.5 mm) { nut = circle(d: 19 mm) }
+  nut = extrude(nut_plan, 3 mm, down: true)
+  frame panel = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
